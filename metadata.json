@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sonia Jemaa — Portfolio Réseaux \u0026 Télécoms",
+  "description": "Portfolio technique détaillé de Sonia Jemaa, Technicienne Supérieure en Infrastructures Réseaux et Télécommunications : études de cas Cisco, Proxmox VE, Windows Server AD, Nagios, Grafana, VoIP 3CX, fibre GPON et cybersécurité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
